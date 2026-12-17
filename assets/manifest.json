@@ -1,0 +1,123 @@
+{
+  "_okuyun": "Dosyayı klasöre koyduktan sonra ilgili kaydın \"on\" değerini true yapın. on:false olan ya da yüklenemeyen her kayıt için oyun yerleşik / yordamsal yedeğini kullanır. Ayrıntı: ASSET-GUIDE.md",
+  "version": 1,
+
+  "characters": {
+    "keeper": {
+      "on": true,
+      "file": "assets/models/characters/fitil_bekcisi.glb",
+      "heightM": 2.5,
+      "yaw": 0,
+      "fade": 0.28,
+      "rootMotion": false,
+      "layers": true,
+      "patrolTimeScale": 1.15,
+      "patrol": {
+        "enabled": true,
+        "mix": { "slow": 0.6, "fast": 0.3, "look": 0.1 },
+        "slow": { "timeScale": 1.15, "dur": [4, 9] },
+        "fast": { "timeScale": 0.95, "dur": [2.5, 5.5] },
+        "look": { "dur": [1.5, 3.5] },
+        "blend": 0.5,
+        "jitter": 0.06
+      },
+      "catch": { "enabled": true, "duration": 2.5, "lean": 1, "curl": 55 },
+      "chaseTimeScale": 0.8,
+      "chaseMax": 2.3,
+      "huntTimeScale": 1.45,
+      "candles": 5,
+      "clips": {
+        "idle": "Idle",
+        "walk": "Elderly_Shaky_Walk",
+        "move": "Walking",
+        "look": "Walk_Slowly_and_Look_Around",
+        "run": "Running",
+        "chase": "Running",
+        "attack": null,
+        "search": "Walk_Slowly_and_Look_Around",
+        "suspicious": "Walking_Scan_with_Sudden_Look_Back",
+        "turnL": "Idle_Turn_Left",
+        "turnR": "Idle_Turn_Right"
+      }
+    },
+    "silas": {
+      "on": true,
+      "file": "assets/models/characters/silas_crowe_web.glb",
+      "heightM": 1.85,
+      "yaw": 0,
+      "fade": 0.25,
+      "hand": "mixamorig:RightHand",
+      "fpEyeOffsetM": 0.08,
+      "clips": {
+        "idle": "Idle_4",
+        "walk": "Walking",
+        "run": "Running",
+        "sprint": null,
+        "back": "Walk_Backward_inplace",
+        "turnL": "Idle_Step_Turn_Left",
+        "turnR": "Idle_Turn_Right",
+        "crouch": "CrouchLookAroundBow",
+        "crouchF": "Cautious_Crouch_Walk_Forward",
+        "crouchB": "Cautious_Crouch_Walk_Backward_inplace",
+        "crouchL": "Cautious_Crouch_Walk_Left_inplace",
+        "crouchR": "Cautious_Crouch_Walk_Right_inplace",
+        "collect": "Collect_Object",
+        "pickup": "Male_Bend_Over_Pick_Up"
+      },
+      "torch": {
+        "on": true,
+        "file": "assets/models/props/el_feneri_1k_web.glb",
+        "lengthM": 0.2,
+        "lens": "-x",
+        "grip": 0.9,
+        "pos": [0, 0, 0],
+        "rot": [0, 0, 0]
+      }
+    }
+  },
+
+  "models": {
+    "wardrobe":     { "on": false, "file": "assets/models/furniture/gardirop.glb",      "height": 1.06 },
+    "chest":        { "on": false, "file": "assets/models/furniture/sandik.glb",        "height": 0.34 },
+    "table":        { "on": false, "file": "assets/models/furniture/masa.glb" },
+    "tableE":       { "on": false, "file": "assets/models/furniture/calisma_masasi.glb" },
+    "vault":        { "on": false, "file": "assets/models/furniture/kasa.glb" },
+    "easel":        { "on": false, "file": "assets/models/furniture/sovale.glb",        "height": 0.95 },
+    "chandelier":   { "on": false, "file": "assets/models/props/avize.glb",             "height": 0.6,  "flames": 8 },
+    "candles":      { "on": false, "file": "assets/models/props/mumlar.glb",            "height": 0.4,  "flames": 6 },
+    "floorcandles": { "on": false, "file": "assets/models/props/ayakli_samdan.glb",     "height": 0.46, "flames": 5 },
+    "skull":        { "on": false, "file": "assets/models/props/kafatasi.glb",          "height": 0.15 },
+    "handlamp":     { "on": false, "file": "assets/models/props/el_feneri.glb" }
+  },
+
+  "decor": [
+    { "key": "kitaplik",     "on": false, "file": "assets/models/furniture/kitaplik.glb",     "maxHeight": 1.15, "maxWidth": 0.7, "maxDepth": 0.17, "replaces": "bookcase", "themes": ["kutuphane", "calisma"] },
+    { "key": "ayna",         "on": false, "file": "assets/models/furniture/kirik_ayna.glb",   "maxHeight": 0.6,  "maxWidth": 0.45, "maxDepth": 0.05, "y": 0.62, "replaces": "mirror", "themes": ["aynali-salon", "yatak", "hol"] },
+    { "key": "duvar_aplik",  "on": false, "file": "assets/models/props/duvar_aplik.glb",      "maxHeight": 0.3,  "maxWidth": 0.2, "maxDepth": 0.17, "y": 0.95, "replaces": "sconce", "flames": 1 },
+    { "key": "duvar_rafi",   "on": false, "file": "assets/models/furniture/duvar_rafi.glb",   "maxHeight": 0.3,  "maxWidth": 0.6, "maxDepth": 0.17, "y": 0.85, "replaces": "shelf" },
+    { "key": "dusmus_cerceve","on": false, "file": "assets/models/props/dusmus_cerceve.glb",  "maxHeight": 0.4,  "maxWidth": 0.5, "maxDepth": 0.17, "replaces": "frame" },
+    { "key": "konsol",       "on": false, "file": "assets/models/furniture/konsol.glb",       "maxHeight": 0.85, "maxWidth": 0.8, "maxDepth": 0.17, "themes": ["hol", "aynali-salon"] },
+    { "key": "sandalye",     "on": false, "file": "assets/models/furniture/eski_sandalye.glb","maxHeight": 0.9,  "maxWidth": 0.45, "maxDepth": 0.17, "themes": ["calisma", "yatak"] }
+  ],
+
+  "textures": {
+    "floor": { "on": false, "tile": 1.4, "normalScale": 1,
+      "2k": { "baseColor": "assets/textures/floor/parke_2k_basecolor.jpg", "normal": "assets/textures/floor/parke_2k_normal.jpg", "roughness": "assets/textures/floor/parke_2k_roughness.jpg", "metallic": null, "ao": "assets/textures/floor/parke_2k_ao.jpg" },
+      "4k": { "baseColor": "assets/textures/floor/parke_4k_basecolor.jpg", "normal": "assets/textures/floor/parke_4k_normal.jpg", "roughness": "assets/textures/floor/parke_4k_roughness.jpg", "metallic": null, "ao": "assets/textures/floor/parke_4k_ao.jpg" } },
+    "wall": { "on": false, "normalScale": 1,
+      "2k": { "baseColor": "assets/textures/wall/duvar_kagidi_2k_basecolor.jpg", "normal": "assets/textures/wall/duvar_kagidi_2k_normal.jpg", "roughness": "assets/textures/wall/duvar_kagidi_2k_roughness.jpg", "metallic": null, "ao": "assets/textures/wall/duvar_kagidi_2k_ao.jpg" },
+      "4k": { "baseColor": "assets/textures/wall/duvar_kagidi_4k_basecolor.jpg", "normal": "assets/textures/wall/duvar_kagidi_4k_normal.jpg", "roughness": "assets/textures/wall/duvar_kagidi_4k_roughness.jpg", "metallic": null, "ao": "assets/textures/wall/duvar_kagidi_4k_ao.jpg" } },
+    "ceil": { "on": false, "tile": 2, "normalScale": 1,
+      "2k": { "baseColor": "assets/textures/ceil/tavan_2k_basecolor.jpg", "normal": "assets/textures/ceil/tavan_2k_normal.jpg", "roughness": "assets/textures/ceil/tavan_2k_roughness.jpg", "metallic": null, "ao": "assets/textures/ceil/tavan_2k_ao.jpg" } }
+  },
+
+  "audio": {
+    "_not": "Ses dosyaları için klasör ve isimler hazır; oyunun ses sistemine henüz bağlanmadı (ASSET-GUIDE.md).",
+    "ambiance": "assets/audio/konak_ortam.ogg",
+    "keeper_breath": "assets/audio/bekci_nefes.ogg",
+    "keeper_steps": "assets/audio/bekci_adim.ogg",
+    "keeper_scream": "assets/audio/bekci_ciglik.ogg",
+    "steps_wood": "assets/audio/adim_ahsap.ogg",
+    "door_creak": "assets/audio/kapi_gicirti.ogg"
+  }
+}
